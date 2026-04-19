@@ -1,0 +1,12 @@
+{
+  "name": "coming-soon-relaunch",
+  "private": true,
+  "scripts": {
+    "sass": "sass scss/main.scss css/styles.css",
+    "sass:watch": "sass --watch scss/main.scss css/styles.css",
+    "export-site": "npm run sass && rm -rf site-export && mkdir -p site-export/css site-export/js site-export/assets && cp index.html site-export/ && cp css/styles.css site-export/css/ && cp js/main.js site-export/js/ && cp assets/golden-zebra.png site-export/assets/"
+  },
+  "devDependencies": {
+    "sass": "^1.77.0"
+  }
+}
